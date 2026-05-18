@@ -1,0 +1,41 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Local env / secrets
+.env
+.envrc
+*.local
+
+# Test, lint, coverage caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Build/package artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+
+# Local databases/logs/runtime files
+*.log
+*.pid
+*.sqlite3
+*.db
+
+# Tool/editor local files
+.vscode/
+.idea/
+.DS_Store
